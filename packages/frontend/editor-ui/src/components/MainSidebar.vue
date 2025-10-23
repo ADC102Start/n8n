@@ -105,6 +105,14 @@ const mainMenuItems = computed(() => [
 		route: { to: { name: VIEWS.VARIABLES } },
 	},
 	{
+		id: 'tobacco-price-calculator',
+		icon: 'variable',
+		label: 'Табачный калькулятор',
+		customIconSize: 'medium',
+		position: 'bottom',
+		route: { to: { name: 'TobaccoPriceCalculator' } },
+	},
+	{
 		id: 'insights',
 		icon: 'chart-bar',
 		label: 'Insights',
